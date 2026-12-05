@@ -1,5 +1,5 @@
 app [Model, program] {
-	roc: "nightly-2026-10-09-258ab27",
+	roc: "nightly-2026-12-05-6dcdf8d",
 	rr: platform "../platform/main.roc",
 }
 
