@@ -1,4 +1,4 @@
-app [Model, program] { roc: "nightly-2026-10-09-258ab27", rr: platform "../../platform/main.roc" }
+app [Model, program] { roc: "nightly-2026-12-12-a6ebb0e", rr: platform "../../platform/main.roc" }
 
 import rr.App
 import rr.Color
